@@ -7279,7 +7279,7 @@
       "url": "https://api.jolpi.ca/ergast/f1/2026/qualifying.json",
       "limit": "100",
       "offset": "0",
-      "total": "479",
+      "total": "501",
       "RaceTable": {
         "season": "2026",
         "Races": [
@@ -9633,11 +9633,11 @@
       "total": "25",
       "StandingsTable": {
         "season": "2026",
-        "round": "22",
+        "round": "23",
         "StandingsLists": [
           {
             "season": "2026",
-            "round": "22",
+            "round": "23",
             "DriverStandings": [
               {
                 "position": "1",
@@ -10261,11 +10261,11 @@
       "total": "11",
       "StandingsTable": {
         "season": "2026",
-        "round": "22",
+        "round": "23",
         "StandingsLists": [
           {
             "season": "2026",
-            "round": "22",
+            "round": "23",
             "ConstructorStandings": [
               {
                 "position": "1",
@@ -10405,5 +10405,5 @@
       }
     }
   },
-  "lastUpdated": "2026-12-05T12:54:23.210Z"
+  "lastUpdated": "2026-12-05T21:41:46.333Z"
 }
